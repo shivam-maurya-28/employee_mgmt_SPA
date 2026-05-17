@@ -53,3 +53,4 @@ VALUES(
 MD5('123456'),
 'admin'
 );
+https://chatgpt.com/share/6a0a0903-a594-83e9-9d8e-1b7f66d9ca34
