@@ -1,0 +1,8 @@
+RewriteEngine on
+RewriteBase /employee-mgmt/
+
+#this check redirect to index.php if the searched is not folder or directory.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^(.*)$ index.php [L]

@@ -15,30 +15,3 @@
     <div id="loginMsg"></div>
 
 </div>
-
-<script>
-
-document.getElementById('loginForm').addEventListener('submit', async function(e){
-
-    e.preventDefault();
-
-    let formData = new FormData(this);
-
-    const response = await fetch('ajax/login.php', {
-        method:'POST',
-        body:formData
-    });
-
-    const result = await response.text();
-
-    if(result == 'success') {
-
-        loadPage('dashboard');
-
-    } else {
-
-        document.getElementById('loginMsg').innerHTML = result;
-    }
-});
-
-</script>
